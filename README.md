@@ -1,5 +1,5 @@
 <h1 align="center">Sardor Sobirov</h1>
-<h3 align="center">CS @ UCSD &nbsp;</h3>
+<h3 align="center">DS @ UCSD &nbsp;</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sardor-sobirov" target="_blank">
