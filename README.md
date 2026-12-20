@@ -5,9 +5,9 @@
   <a href="https://sardors-portfolio.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/sardor-sobirov/">LinkedIn</a>
 </p>
 
-I work at Mount Rainier National Park, where I use field measurements and seismic data to study natural hazards. My interests include environmental seismology, statistical modeling, and geospatial analysis.
+I currently analyze natural hazard data at Mount Rainier National Park. I’m interested in statistical modeling, geospatial analysis, and geophysical sciences.
 
-### Selected projects
+### Here’s some of my work
 
 - [Reading the Corn Belt](https://github.com/sardorsob/Nafsi-Corn-Belt-Modeling) — Tracking crop growth and soil moisture across 13 states with satellite data.
 - [Wildfire Property Intelligence](https://github.com/sardorsob/Wildfire-Property-Intelligence) — Finding inconsistencies in California property records used to assess wildfire risk.
@@ -15,4 +15,7 @@ I work at Mount Rainier National Park, where I use field measurements and seismi
 
 ### Stack
 
-`Python` `R` `SQL` `PyMC` `PyTorch` `QGIS` `MapLibre` `D3.js`
+- **Languages** · Python, R, SQL
+- **Statistical modeling** · SciPy, PyMC
+- **Machine learning** · scikit-learn, PyTorch
+- **Geospatial visualization** · QGIS, MapLibre, D3.js
